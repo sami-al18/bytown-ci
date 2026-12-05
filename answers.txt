@@ -1,0 +1,3 @@
+Q1: the package job has needs because test runs only after the test job succeeds, if any test matric run fails, package is skipped
+Q2: continuous delivery keeps changes ready for production but may require manual approval while continuous deployment automatically releases every passing change to production
+Q3: jenkins is commonly self-hosted and highly customizable, while gitHub actions is integrated into gitHub, a company may choose jenkins for on-premises control and custom integrations
